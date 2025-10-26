@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="44636151-3cb0-4678-90ff-6b798d745d67" name="Default Changelist" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ComposerSettings">
+    <execution />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="JavaScript File" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 4
+}</component>
+  <component name="ProjectId" id="1mQ44IkQCgj4ywjXxVb60Lebtd0" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;last_opened_file_path&quot;: &quot;C:/xampp/Xampp/htdocs/digikala2020&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;yarn&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="J:\xampp\htdocs\digikala2020\public" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="J:\xampp\htdocs\digikala2020\public\css" />
+      <recent name="J:\xampp\htdocs\digikala2020\public" />
+    </key>
+  </component>
+  <component name="RunAnythingCache">
+    <option name="myCommands">
+      <command value="laravel" />
+    </option>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-5c90d61e3bab-JavaScript-PS-242.23726.107" />
+        <option value="bundled-php-predefined-a98d8de5180a-90914f2295cb-com.jetbrains.php.sharedIndexes-PS-242.23726.107" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="44636151-3cb0-4678-90ff-6b798d745d67" name="Default Changelist" comment="" />
+      <created>1609412288352</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1609412288352</updated>
+      <workItem from="1609412289614" duration="3526000" />
+      <workItem from="1609496144375" duration="9703000" />
+      <workItem from="1609668920953" duration="3289000" />
+      <workItem from="1609674369178" duration="91000" />
+      <workItem from="1609675066148" duration="743000" />
+      <workItem from="1609675825961" duration="467000" />
+      <workItem from="1609700989358" duration="83000" />
+      <workItem from="1609838901449" duration="55000" />
+      <workItem from="1609870843407" duration="407000" />
+      <workItem from="1610210326525" duration="4762000" />
+      <workItem from="1610271006546" duration="3014000" />
+      <workItem from="1610448168675" duration="903000" />
+      <workItem from="1610449443308" duration="862000" />
+      <workItem from="1610794668907" duration="15179000" />
+      <workItem from="1610882409690" duration="2123000" />
+      <workItem from="1610885281192" duration="11161000" />
+      <workItem from="1611044710102" duration="9804000" />
+      <workItem from="1611134880953" duration="12917000" />
+      <workItem from="1611390738761" duration="46000" />
+      <workItem from="1611391358746" duration="18000" />
+      <workItem from="1611398331002" duration="639000" />
+      <workItem from="1611487552972" duration="12571000" />
+      <workItem from="1611513595820" duration="670000" />
+      <workItem from="1611687157626" duration="769000" />
+      <workItem from="1611690544110" duration="632000" />
+      <workItem from="1611695381732" duration="253000" />
+      <workItem from="1611695704952" duration="51000" />
+      <workItem from="1611695808547" duration="15000" />
+      <workItem from="1611843120334" duration="1580000" />
+      <workItem from="1611916755440" duration="1898000" />
+      <workItem from="1611921944897" duration="348000" />
+      <workItem from="1611998130450" duration="2035000" />
+      <workItem from="1612006569070" duration="5187000" />
+      <workItem from="1612094086758" duration="7217000" />
+      <workItem from="1612105912043" duration="1736000" />
+      <workItem from="1612211934756" duration="638000" />
+      <workItem from="1612260208861" duration="16708000" />
+      <workItem from="1612290443031" duration="88000" />
+      <workItem from="1612306356993" duration="1642000" />
+      <workItem from="1612351019587" duration="4499000" />
+      <workItem from="1612438368129" duration="6088000" />
+      <workItem from="1612524764401" duration="6676000" />
+      <workItem from="1612984324970" duration="861000" />
+      <workItem from="1612986306101" duration="617000" />
+      <workItem from="1613302807882" duration="1613000" />
+      <workItem from="1613776601106" duration="1007000" />
+      <workItem from="1613821743801" duration="7338000" />
+      <workItem from="1613907630957" duration="12228000" />
+      <workItem from="1614081259460" duration="6495000" />
+      <workItem from="1614089015208" duration="1407000" />
+      <workItem from="1614168536089" duration="5404000" />
+      <workItem from="1614255736281" duration="26000" />
+      <workItem from="1614337318771" duration="10233000" />
+      <workItem from="1614356497804" duration="599000" />
+      <workItem from="1614680553186" duration="22241000" />
+      <workItem from="1614769230730" duration="1405000" />
+      <workItem from="1614977855256" duration="1798000" />
+      <workItem from="1614980364239" duration="1194000" />
+      <workItem from="1615047376740" duration="8110000" />
+      <workItem from="1615113900844" duration="15260000" />
+      <workItem from="1615279508778" duration="603000" />
+      <workItem from="1615372279394" duration="3728000" />
+      <workItem from="1615456223346" duration="16838000" />
+      <workItem from="1615487659901" duration="1357000" />
+      <workItem from="1615629602039" duration="16976000" />
+      <workItem from="1615713468906" duration="16616000" />
+      <workItem from="1615884865793" duration="15495000" />
+      <workItem from="1615971362884" duration="16975000" />
+      <workItem from="1616056059531" duration="21862000" />
+      <workItem from="1616143113018" duration="13493000" />
+      <workItem from="1616184256157" duration="7429000" />
+      <workItem from="1616318842953" duration="25173000" />
+      <workItem from="1616403328418" duration="10470000" />
+      <workItem from="1616444306093" duration="4854000" />
+      <workItem from="1616511594473" duration="12003000" />
+      <workItem from="1616577809468" duration="18130000" />
+      <workItem from="1616609602018" duration="5979000" />
+      <workItem from="1616673922875" duration="15833000" />
+      <workItem from="1616705606111" duration="9796000" />
+      <workItem from="1616754331997" duration="26948000" />
+      <workItem from="1616846601765" duration="6238000" />
+      <workItem from="1616938569362" duration="70000" />
+      <workItem from="1617018052488" duration="20027000" />
+      <workItem from="1617107606365" duration="18440000" />
+      <workItem from="1617184077875" duration="21148000" />
+      <workItem from="1617533978020" duration="102000" />
+      <workItem from="1617718466132" duration="1729000" />
+      <workItem from="1618329745598" duration="13990000" />
+      <workItem from="1618405426821" duration="5650000" />
+      <workItem from="1618433078217" duration="784000" />
+      <workItem from="1618493432226" duration="3215000" />
+      <workItem from="1618505779964" duration="500000" />
+      <workItem from="1618511567523" duration="1822000" />
+      <workItem from="1618566294259" duration="3253000" />
+      <workItem from="1618661167902" duration="1221000" />
+      <workItem from="1618748663644" duration="1748000" />
+      <workItem from="1618832566568" duration="1016000" />
+      <workItem from="1618854044217" duration="608000" />
+      <workItem from="1618944347094" duration="2328000" />
+      <workItem from="1619090185631" duration="1146000" />
+      <workItem from="1619121967316" duration="4333000" />
+      <workItem from="1619172569789" duration="1849000" />
+      <workItem from="1619259002159" duration="1283000" />
+      <workItem from="1619620585685" duration="2389000" />
+      <workItem from="1619711578939" duration="717000" />
+      <workItem from="1622835802800" duration="749000" />
+      <workItem from="1622836834290" duration="619000" />
+      <workItem from="1622881303466" duration="4390000" />
+      <workItem from="1623582979058" duration="600000" />
+      <workItem from="1623602066915" duration="999000" />
+      <workItem from="1623604396322" duration="119000" />
+      <workItem from="1623609661161" duration="594000" />
+      <workItem from="1623670396397" duration="7432000" />
+      <workItem from="1623693109942" duration="605000" />
+      <workItem from="1623751222312" duration="4917000" />
+      <workItem from="1623770795591" duration="5717000" />
+      <workItem from="1623837159427" duration="11886000" />
+      <workItem from="1749356095941" duration="2285000" />
+      <workItem from="1749402789947" duration="3312000" />
+      <workItem from="1749637339123" duration="411000" />
+      <workItem from="1749638112210" duration="1069000" />
+      <workItem from="1749664430741" duration="1218000" />
+      <workItem from="1749835862959" duration="207000" />
+      <workItem from="1750009420419" duration="492000" />
+      <workItem from="1750404528622" duration="12000" />
+      <workItem from="1750404582755" duration="214000" />
+      <workItem from="1750404809789" duration="72000" />
+      <workItem from="1750409929003" duration="21000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="php">
+          <url>file://$PROJECT_DIR$/views/profile/profile_left_box_personal_info.php</url>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="php">
+          <url>file://$PROJECT_DIR$/views/profile/profile_left_box_personal_info.php</url>
+          <line>13</line>
+          <option name="timeStamp" value="2" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
+  </component>
+</project>
